@@ -1,0 +1,21 @@
+---
+layout: default
+---
+
+<style>main.container { max-width: 820px; }</style>
+
+<article class="essay">
+  <h1>{{ page.title }}</h1>
+  {% if page.byline %}<p class="essay-byline">{{ page.byline }}</p>{% endif %}
+
+  {% if page.image contains "://" %}{% assign img = page.image %}{% else %}{% assign img = page.image | relative_url %}{% endif %}
+  <p><img src="{{ img }}" alt="{{ page.imagealt }}" class="project-image" /></p>
+
+  {{ content }}
+
+  {% if page.technologies %}<p><strong>Technologies Used</strong>: {{ page.technologies | join: ", " }}</p>{% endif %}
+</article>
+
+<a href={{ "/projects/" | relative_url }} class="back-arrow">
+    <i class="bi bi-arrow-left-circle-fill"></i> Back to Projects
+</a>

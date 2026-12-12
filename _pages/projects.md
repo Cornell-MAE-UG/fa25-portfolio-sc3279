@@ -9,7 +9,8 @@ permalink: /projects/
     {% for project in site.projects %}
       <div class="gallery-item">
         <a href="{{ project.url | relative_url }}">
-          <img src="{{ project.image | relative_url }}" alt="{{ project.title }}" />
+          {% if project.image contains "://" %}{% assign img = project.image %}{% else %}{% assign img = project.image | relative_url %}{% endif %}
+          <img src="{{ img }}" alt="{{ project.title }}" />
           <p>{{ project.title}}</p>
         </a>
       </div>
