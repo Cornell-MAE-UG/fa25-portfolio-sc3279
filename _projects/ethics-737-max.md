@@ -3,8 +3,8 @@ layout: essay
 title: "MAE 4300 Essay"
 description: Using the Luegenbiehl framework to answer three "should" questions about MCAS, delegated certification, and pilot training on the Boeing 737 MAX
 technologies: [Engineering Ethics, ASME Code of Ethics, Luegenbiehl Framework]
-image: /assets/images/lion-air-737.png
-imagealt: Lion Air Boeing 737-800 PK-LKS partly submerged after crashing short of the runway in Bali, Indonesia, in 2013
+image: /assets/images/boeing-737-max.png
+imagealt: Boeing 737 MAX test aircraft on approach with its landing gear down
 byline: Steven Chen · Cornell University, Mechanical Engineering · Fall 2026
 ---
 
