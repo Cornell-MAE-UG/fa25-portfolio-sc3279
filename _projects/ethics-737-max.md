@@ -1,10 +1,10 @@
 ---
 layout: essay
-title: "Should the Engineer Sign? Ethics and the Boeing 737 MAX"
+title: "MAE 4300 Essay"
 description: Using the Luegenbiehl framework to answer three "should" questions about MCAS, delegated certification, and pilot training on the Boeing 737 MAX
 technologies: [Engineering Ethics, ASME Code of Ethics, Luegenbiehl Framework]
-image: https://commons.wikimedia.org/wiki/Special:FilePath/Boeing_737_MAX_grounded_at_KMWH.jpg?width=1200
-imagealt: Rows of grounded Boeing 737 MAX aircraft parked at Grant County International Airport, Moses Lake, Washington, in October 2019
+image: /assets/images/lion-air-737.png
+imagealt: Lion Air Boeing 737-800 PK-LKS partly submerged after crashing short of the runway in Bali, Indonesia, in 2013
 byline: Steven Chen · Cornell University, Mechanical Engineering · Fall 2026
 ---
 
@@ -67,4 +67,3 @@ The 737 MAX shows that a disaster doesn't need a bad person. Each link in the ch
 [5] Federal Aviation Administration, *Summary of the FAA's Review of the Boeing 737 MAX: Return to Service of the Boeing 737 MAX Aircraft*, November 18, 2020.  
 [6] Aircraft Certification, Safety, and Accountability Act, Division V of the Consolidated Appropriations Act, 2021, Pub. L. 116-260, December 27, 2020.
 
-*Photo: Grounded 737 MAX aircraft at Grant County International Airport, Moses Lake, WA, October 2019. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boeing_737_MAX_grounded_at_KMWH.jpg), CC BY-SA.*

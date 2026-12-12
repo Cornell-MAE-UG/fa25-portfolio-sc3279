@@ -8,9 +8,6 @@ layout: default
   <h1>{{ page.title }}</h1>
   {% if page.byline %}<p class="essay-byline">{{ page.byline }}</p>{% endif %}
 
-  {% if page.image contains "://" %}{% assign img = page.image %}{% else %}{% assign img = page.image | relative_url %}{% endif %}
-  <p><img src="{{ img }}" alt="{{ page.imagealt }}" class="project-image" /></p>
-
   {{ content }}
 
   {% if page.technologies %}<p><strong>Technologies Used</strong>: {{ page.technologies | join: ", " }}</p>{% endif %}
